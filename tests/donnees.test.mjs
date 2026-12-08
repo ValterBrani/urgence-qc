@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import {
   versNombre, tauxOccupation, etat, normaliser, lireReponse, chargerReleve, heureReleve,
   ageMinutes, maintenantAuQuebec, distanceKm, enrichir, filtrer, trier, etablissements,
-  formater, liensItineraire, nomLisible, cleVille, codePostal, positionVille,
+  formater, liensItineraire, nomLisible, cleVille, codePostal, positionVille, positionSecteur,
 } from '../js/donnees.js';
 
 const exemple = JSON.parse(readFileSync(new URL('./exemple-api.json', import.meta.url), 'utf8'));
@@ -172,4 +172,14 @@ test('recherche de ville locale et code postal', () => {
   assert.equal(codePostal('H3Z 2Y7'), 'H3Z 2Y7');
   assert.equal(codePostal('12345'), null);
   assert.equal(codePostal('D1A 1A1'), null);
+});
+
+test('repli par secteur postal (G5L : Rimouski)', () => {
+  const { secteurs } = JSON.parse(readFileSync(new URL('../data/secteurs-postaux.json', import.meta.url), 'utf8'));
+  const p = positionSecteur('g5l 5t1', secteurs);
+  assert.equal(p.secteur, 'G5L');
+  assert.ok(Math.abs(p.lat - 48.45) < 0.1 && Math.abs(p.lon + 68.52) < 0.15, JSON.stringify(p));
+  assert.ok(positionSecteur('H3A1A1', secteurs));
+  assert.equal(positionSecteur('Z9Z 9Z9', secteurs), null);
+  assert.equal(positionSecteur('rimouski', secteurs), null);
 });

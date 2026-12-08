@@ -14,6 +14,7 @@ Page web statique qui montre l'achalandage des salles d'urgence du Québec et ai
 - Rafraîchissement automatique toutes les 10 minutes quand la page est visible. Un avertissement s'affiche quand le relevé a plus de 2 heures.
 - La carte (Leaflet 1.9.4, avec empreinte SRI) n'est chargée qu'au clic sur « Afficher la carte ».
 - La recherche d'une ville connue (où il y a une urgence) se fait sans réseau. Les autres villes et les codes postaux sont envoyés à Nominatim (OpenStreetMap), au plus une requête par seconde, seulement au clic sur « Chercher ».
+- Nominatim ne connaît qu'une partie des codes postaux canadiens. S'il ne trouve pas le code, la page utilise une position approximative du secteur postal (3 premiers caractères, `data/secteurs-postaux.json`, 327 secteurs du Québec), calculée à partir des installations du fichier M02.
 
 ## Structure
 
@@ -23,7 +24,8 @@ Page web statique qui montre l'achalandage des salles d'urgence du Québec et ai
 | `js/donnees.js` | Module de données (fonctions pures, testées) |
 | `js/carte.js` | Carte Leaflet, chargée à la demande |
 | `data/installations.json` | `No_permis_installation` → nom, adresse, ville, lat, lon |
-| `scripts/construire-installations.mjs` | Script qui fabrique `data/installations.json` |
+| `data/secteurs-postaux.json` | Secteur postal (ex. `G5L`) → position approximative |
+| `scripts/construire-installations.mjs` | Script qui fabrique les deux fichiers de `data/` |
 | `scripts/correspondances.json` | Correspondances vérifiées à la main |
 | `tests/` | Tests `node --test` et un relevé réel pour les tests |
 

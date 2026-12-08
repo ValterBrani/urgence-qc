@@ -1,7 +1,7 @@
 // Interface de la page. Aucune donnée externe n'est insérée comme HTML : textContent seulement.
 import {
   chargerReleve, enrichir, filtrer, trier, etablissements, heureReleve, ageMinutes,
-  formater, liensItineraire, nomLisible, positionVille, codePostal,
+  formater, liensItineraire, nomLisible, positionVille, positionSecteur, codePostal,
 } from './donnees.js';
 
 const RAFRAICHISSEMENT_MS = 10 * 60 * 1000;
@@ -18,6 +18,7 @@ const el = {
 const etat = {
   urgences: [],          // relevé normalisé
   installations: {},     // data/installations.json
+  secteurs: {},          // data/secteurs-postaux.json
   position: null,        // { lat, lon, libelle }
   dernierChargement: 0,
   carte: null,           // module carte.js, chargé à la demande
@@ -193,15 +194,24 @@ el.formLieu.addEventListener('submit', async (ev) => {
   if (!texte) return;
   const local = positionVille(texte, etat.installations);
   if (local) { definirPosition(local, `Distances calculées depuis ${local.libelle}.`); return; }
+  const cp = codePostal(texte);
   el.etatPosition.textContent = 'Recherche du lieu…';
+  let trouve = null;
   try {
-    const trouve = await chercherNominatim(texte);
-    if (trouve) definirPosition(trouve, `Distances calculées depuis « ${texte} ».`);
-    else el.etatPosition.textContent = `Lieu « ${texte} » introuvable. Vérifiez l'orthographe ou le code postal.`;
+    trouve = await chercherNominatim(texte);
   } catch (erreur) {
     console.error(erreur);
-    el.etatPosition.textContent = 'La recherche de lieu ne répond pas. Réessayez dans un moment.';
   }
+  if (trouve) { definirPosition(trouve, `Distances calculées depuis « ${cp ?? texte} ».`); return; }
+  // Nominatim ne connaît pas tous les codes postaux : repli sur le secteur (3 premiers caractères).
+  const secteur = cp ? positionSecteur(cp, etat.secteurs) : null;
+  if (secteur) {
+    definirPosition(secteur, `Code postal ${cp} : position approximative (secteur ${secteur.secteur}).`);
+    return;
+  }
+  el.etatPosition.textContent = cp
+    ? `Code postal ${cp} introuvable. Essayez le nom de votre ville.`
+    : `Lieu « ${texte} » introuvable. Vérifiez l'orthographe, ou essayez un code postal.`;
 });
 
 for (const s of [el.etablissement, el.rayon, el.tri]) s.addEventListener('change', afficher);
@@ -243,6 +253,11 @@ async function demarrer() {
     el.villes.replaceChildren(...villes.map((v) => creer('option', { attrs: { value: v } })));
   } catch (erreur) {
     console.error('Coordonnées indisponibles', erreur);
+  }
+  try {
+    etat.secteurs = (await (await fetch('data/secteurs-postaux.json')).json()).secteurs ?? {};
+  } catch (erreur) {
+    console.error('Secteurs postaux indisponibles', erreur);
   }
   await charger();
 }

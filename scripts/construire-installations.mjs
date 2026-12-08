@@ -99,31 +99,42 @@ for (const u of urgences) {
   };
 }
 
-// Secteurs postaux (RTA, 3 premiers caractères) : position médiane de toutes les installations
-// du réseau (CLSC, CHSLD, hôpitaux…) qui s'y trouvent. Sert de repli quand Nominatim ne connaît
-// pas un code postal complet (sa couverture des codes postaux canadiens est partielle).
+// Secteurs postaux (RTA, 3 premiers caractères), pour le repli quand Nominatim ne connaît pas
+// un code postal complet (sa couverture des codes postaux canadiens est partielle).
+//   1. Position médiane des installations M02 du secteur (CLSC, CHSLD, hôpitaux…) : fiable.
+//   2. Sinon, centre interpolé de Ressources naturelles Canada (scripts/secteurs-rncan.json),
+//      s'il tombe au Québec. Ces centres sont parfois faux (ex. G3Z placé loin de Charlevoix),
+//      d'où la priorité donnée à M02.
 const mediane = (v) => { const t = [...v].sort((a, b) => a - b); const m = t.length >> 1; return t.length % 2 ? t[m] : (t[m - 1] + t[m]) / 2; };
+const auQuebec = (lat, lon) => lat > 44.9 && lat < 62.6 && lon > -79.8 && lon < -57.1;
+// Pour RNCan seulement : exclut l'Ontario au sud de la rivière des Outaouais (ex. J7M y est placé).
+const plausibleRncan = (lat, lon) => auQuebec(lat, lon) && !(lon < -74.4 && lat < 45.35);
 const parSecteur = new Map();
 for (const r of m02) {
   const cp = r.CODE_POSTA.toUpperCase().replace(/\s/g, '');
   const lat = Number(r.LATITUDE), lon = Number(r.LONGITUDE);
-  if (!/^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(cp) || !(lat > 44.9 && lat < 62.6 && lon > -79.8 && lon < -57.1)) continue;
+  if (!/^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(cp) || !auQuebec(lat, lon)) continue;
   const k = cp.slice(0, 3);
   parSecteur.set(k, [...(parSecteur.get(k) ?? []), [lat, lon]]);
 }
-const secteurs = Object.fromEntries([...parSecteur.keys()].sort().map((k) => {
-  const pts = parSecteur.get(k);
-  return [k, {
+const secteurs = {};
+for (const [k, pts] of parSecteur) {
+  secteurs[k] = {
     lat: Math.round(mediane(pts.map((p) => p[0])) * 1e4) / 1e4,
     lon: Math.round(mediane(pts.map((p) => p[1])) * 1e4) / 1e4,
-    n: pts.length,
-  }];
-}));
+  };
+}
+const rncan = JSON.parse(readFileSync(join(ici, 'secteurs-rncan.json'), 'utf8')).secteurs;
+let ajoutsRncan = 0;
+for (const [k, p] of Object.entries(rncan)) {
+  if (!secteurs[k] && plausibleRncan(p.lat, p.lon)) { secteurs[k] = { lat: p.lat, lon: p.lon }; ajoutsRncan++; }
+}
+const secteursTries = Object.fromEntries(Object.keys(secteurs).sort().map((k) => [k, secteurs[k]]));
 writeFileSync(join(ici, '..', 'data', 'secteurs-postaux.json'), JSON.stringify({
-  source: 'Médiane des positions des installations du fichier M02 (MSSS, via Données Québec, CC-BY 4.0) par secteur postal',
-  secteurs,
+  source: 'Médiane des installations du fichier M02 (MSSS, via Données Québec, CC-BY 4.0) ; à défaut, centres des secteurs postaux du service de géolocalisation de Ressources naturelles Canada',
+  secteurs: secteursTries,
 }) + '\n');
-console.log(`Secteurs postaux écrits : ${Object.keys(secteurs).length}`);
+console.log(`Secteurs postaux écrits : ${Object.keys(secteursTries).length} (${parSecteur.size} par M02, ${ajoutsRncan} par RNCan)`);
 
 const ordonne = Object.fromEntries(Object.keys(sortie).sort().map((k) => [k, sortie[k]]));
 const fichier = {

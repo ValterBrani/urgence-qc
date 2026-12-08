@@ -180,6 +180,10 @@ test('repli par secteur postal (G5L : Rimouski)', () => {
   assert.equal(p.secteur, 'G5L');
   assert.ok(Math.abs(p.lat - 48.45) < 0.1 && Math.abs(p.lon + 68.52) < 0.15, JSON.stringify(p));
   assert.ok(positionSecteur('H3A1A1', secteurs));
+  // Secteur sans installation M02, complété par RNCan (Québec, secteur ouest).
+  const g2g = positionSecteur('g2g0j8', secteurs);
+  assert.ok(g2g && Math.abs(g2g.lat - 46.8) < 0.1 && Math.abs(g2g.lon + 71.43) < 0.1, JSON.stringify(g2g));
+  assert.ok(Object.keys(secteurs).length > 400);
   assert.equal(positionSecteur('Z9Z 9Z9', secteurs), null);
   assert.equal(positionSecteur('rimouski', secteurs), null);
 });

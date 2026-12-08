@@ -217,3 +217,10 @@ export function positionVille(texte, installations) {
     libelle: lieux[0].ville,
   };
 }
+
+/** Position approximative d'un code postal par son secteur (3 premiers caractères), sans réseau. */
+export function positionSecteur(cp, secteurs) {
+  const k = codePostal(cp)?.slice(0, 3);
+  const s = k ? secteurs?.[k] : null;
+  return s && Number.isFinite(s.lat) && Number.isFinite(s.lon) ? { lat: s.lat, lon: s.lon, secteur: k } : null;
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://unpkg.com; style-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self' https://www.donneesquebec.ca https://nominatim.openstreetmap.org; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Achalandage des urgences du Québec, mis à jour toutes les heures. Trouvez une urgence moins pleine près de chez vous. Site non officiel.">
+  <title>Urgences du Québec — achalandage en direct</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="evitement" href="#liste">Aller à la liste des urgences</a>
+
+  <header class="entete">
+    <h1>Urgences du Québec</h1>
+    <p class="sous-titre">Achalandage des salles d'urgence, d'après les données publiques du ministère de la Santé.</p>
+  </header>
+
+  <aside class="alerte" role="note" aria-label="Avertissement important">
+    <p class="alerte-principale"><strong>En cas d'urgence, composez le <a href="tel:911">911</a>.</strong>
+      Pour un conseil santé, appelez <a href="tel:811">Info-Santé 811</a>.</p>
+    <p>Le taux d'occupation des civières <strong>ne dit pas le temps d'attente</strong>. Site non officiel.</p>
+  </aside>
+
+  <main>
+    <section class="controles" aria-labelledby="titre-recherche">
+      <h2 id="titre-recherche" class="visuellement-cache">Rechercher et filtrer</h2>
+
+      <div class="position">
+        <button type="button" id="btn-localiser" class="bouton principal">📍 Urgences près de moi</button>
+        <form id="form-lieu" class="form-lieu" role="search">
+          <label for="champ-lieu">Ou entrez une ville ou un code postal</label>
+          <div class="ligne">
+            <input id="champ-lieu" name="lieu" type="search" autocomplete="off" list="villes" placeholder="ex. Rimouski ou G5L 5T1" maxlength="80">
+            <button type="submit" class="bouton">Chercher</button>
+          </div>
+          <datalist id="villes"></datalist>
+        </form>
+        <p id="etat-position" class="etat-position" aria-live="polite"></p>
+      </div>
+
+      <div class="filtres">
+        <label>Région (établissement)
+          <select id="filtre-etablissement"><option value="">Toutes les régions</option></select>
+        </label>
+        <label>Rayon
+          <select id="filtre-rayon" disabled>
+            <option value="">Sans limite</option>
+            <option value="10">10 km</option>
+            <option value="25">25 km</option>
+            <option value="50" selected>50 km</option>
+            <option value="100">100 km</option>
+            <option value="250">250 km</option>
+          </select>
+        </label>
+        <label>Trier par
+          <select id="filtre-tri">
+            <option value="distance">Distance</option>
+            <option value="taux">Taux d'occupation (le moins plein d'abord)</option>
+            <option value="nom">Nom</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="releve">
+        <p id="heure-releve" aria-live="polite">Chargement des données…</p>
+        <button type="button" id="btn-rafraichir" class="bouton secondaire">↻ Rafraîchir</button>
+        <button type="button" id="btn-carte" class="bouton secondaire" aria-expanded="false" aria-controls="section-carte">🗺 Afficher la carte</button>
+      </div>
+      <p class="legende">États : <span class="badge faible">● Faible</span> moins de 75 % ·
+        <span class="badge eleve">◆ Élevé</span> de 75 % à 99 % ·
+        <span class="badge sature">▲ Saturé</span> 100 % ou plus des civières fonctionnelles occupées ·
+        <span class="badge inconnu">? Inconnu</span> pas d'information.</p>
+    </section>
+
+    <section id="section-carte" class="carte-section" hidden aria-label="Carte des urgences">
+      <div id="carte" class="carte"></div>
+    </section>
+
+    <section aria-labelledby="titre-liste">
+      <h2 id="titre-liste" class="titre-liste">Urgences <span id="compte"></span></h2>
+      <p id="message-liste" class="message" aria-live="polite"></p>
+      <ol id="liste" class="liste" tabindex="-1"></ol>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><strong>Site non officiel</strong>, sans lien avec le gouvernement du Québec. Les données sont publiées toutes les heures et peuvent avoir du retard. Le taux d'occupation compare les civières occupées aux civières fonctionnelles ; il ne mesure ni le temps d'attente, ni le nombre de patients ambulatoires (en salle d'attente). Pour un problème de santé mineur, pensez à Info-Santé 811, à votre pharmacien ou à une clinique.</p>
+    <p>Source : « Fichier horaire des données de la situation à l'urgence » et « Fichiers cartographiques M02 des installations et établissements », ministère de la Santé et des Services sociaux, via <a href="https://www.donneesquebec.ca/recherche/dataset/fichier-horaire-des-donnees-de-la-situation-a-l-urgence">Données Québec</a>, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC-BY 4.0</a>.</p>
+    <p>Vie privée : votre position reste dans votre navigateur. Une recherche de ville ou de code postal qui n'est pas dans notre liste est envoyée à <a href="https://nominatim.openstreetmap.org/">Nominatim</a> (OpenStreetMap). Fond de carte © <a href="https://www.openstreetmap.org/copyright">contributeurs d'OpenStreetMap</a>.</p>
+    <p><a href="https://github.com/ValterBrani/urgence-qc">Code source</a> (licence MIT).</p>
+  </footer>
+</body>
+</html>

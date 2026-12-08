@@ -1,0 +1,1086 @@
+{
+ "source": "Fichiers cartographiques M02 des installations et établissements, ministère de la Santé et des Services sociaux, via Données Québec (CC-BY 4.0)",
+ "date_m02": "2026-12-07",
+ "installations": {
+  "12420774": {
+   "nom": "HÔPITAL SANTA CABRINI",
+   "adresse": "5655, rue Saint-Zotique Est",
+   "ville": "Montréal",
+   "code_postal": "H1T 1P7",
+   "lat": 45.5801,
+   "lon": -73.5717,
+   "code_m02": "51235919"
+  },
+  "12431656": {
+   "nom": "INSTITUT DE CARDIOLOGIE DE MONTRÉAL",
+   "adresse": "5000, rue Bélanger",
+   "ville": "Montréal",
+   "code_postal": "H1T 1C8",
+   "lat": 45.5738,
+   "lon": -73.5778,
+   "code_m02": "51248201"
+  },
+  "12475976": {
+   "nom": "HÔPITAL DU SACRÉ-COEUR-DE-MONTRÉAL",
+   "adresse": "5400, boulevard Gouin Ouest",
+   "ville": "Montréal",
+   "code_postal": "H4J 1C5",
+   "lat": 45.5326,
+   "lon": -73.714,
+   "code_m02": "12475976"
+  },
+  "12599213": {
+   "nom": "HÔPITAL GÉNÉRAL DE MONTRÉAL",
+   "adresse": "1650, avenue Cedar",
+   "ville": "Montréal",
+   "code_postal": "H3G 1A4",
+   "lat": 45.497,
+   "lon": -73.589,
+   "code_m02": "51248219"
+  },
+  "12685608": {
+   "nom": "CENTRE HOSPITALIER UNIVERSITAIRE GÉNÉRAL JUIF",
+   "adresse": "4335, chemin de la Côte-Sainte-Catherine",
+   "ville": "Montréal",
+   "code_postal": "H3T 1E4",
+   "lat": 45.4958,
+   "lon": -73.6306,
+   "code_m02": "51233013"
+  },
+  "12745725": {
+   "nom": "CENTRE HOSPITALIER DE ST. MARY",
+   "adresse": "3830, avenue Lacombe",
+   "ville": "Montréal",
+   "code_postal": "H3T 1M5",
+   "lat": 45.4949,
+   "lon": -73.6241,
+   "code_m02": "51248243"
+  },
+  "12934659": {
+   "nom": "HÔPITAL MAISONNEUVE-ROSEMONT",
+   "adresse": "5415, boulevard de l'Assomption",
+   "ville": "Montréal",
+   "code_postal": "H1T 2M4",
+   "lat": 45.5742,
+   "lon": -73.5585,
+   "code_m02": "12934659"
+  },
+  "13508718": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX D'ARGENTEUIL",
+   "adresse": "145, avenue de la Providence",
+   "ville": "Lachute",
+   "code_postal": "J8H 4C7",
+   "lat": 45.6619,
+   "lon": -74.3521,
+   "code_m02": "51245306"
+  },
+  "14628986": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE FERMONT",
+   "adresse": "1, rue Aquilon",
+   "ville": "Fermont",
+   "code_postal": "G0G 1J0",
+   "lat": 52.7967,
+   "lon": -67.0904,
+   "code_m02": "51245108"
+  },
+  "51216687": {
+   "nom": "CHUS - HÔPITAL FLEURIMONT",
+   "adresse": "3001, 12e Avenue Nord",
+   "ville": "Sherbrooke",
+   "code_postal": "J1H 5N4",
+   "lat": 45.4478,
+   "lon": -71.869,
+   "code_m02": "51216687"
+  },
+  "51216695": {
+   "nom": "CHUS - HÔTEL-DIEU DE SHERBROOKE",
+   "adresse": "580, rue Bowen Sud",
+   "ville": "Sherbrooke",
+   "code_postal": "J1G 2E8",
+   "lat": 45.3984,
+   "lon": -71.8779,
+   "code_m02": "51216695"
+  },
+  "51217529": {
+   "nom": "HÔPITAL DU SAINT-SACREMENT",
+   "adresse": "1050, chemin Sainte-Foy",
+   "ville": "Québec",
+   "code_postal": "G1S 4L8",
+   "lat": 46.7994,
+   "lon": -71.2464,
+   "code_m02": "51217529"
+  },
+  "51217586": {
+   "nom": "L'HÔTEL-DIEU DE QUÉBEC",
+   "adresse": "11, Côte du Palais",
+   "ville": "Québec",
+   "code_postal": "G1R 2J6",
+   "lat": 46.8154,
+   "lon": -71.211,
+   "code_m02": "51217586"
+  },
+  "51217594": {
+   "nom": "CENTRE HOSPITALIER DE L'UNIVERSITÉ LAVAL",
+   "adresse": "2705, boulevard Laurier",
+   "ville": "Québec",
+   "code_postal": "G1V 4G2",
+   "lat": 46.7679,
+   "lon": -71.2823,
+   "code_m02": "51217594"
+  },
+  "51217602": {
+   "nom": "HÔPITAL SAINT-FRANÇOIS D'ASSISE",
+   "adresse": "10, rue de l'Espinay",
+   "ville": "Québec",
+   "code_postal": "G1L 3L5",
+   "lat": 46.8278,
+   "lon": -71.2366,
+   "code_m02": "51217602"
+  },
+  "51217610": {
+   "nom": "HÔPITAL DE MONT-LAURIER",
+   "adresse": "2561, chemin de la Lièvre Sud",
+   "ville": "Mont-Laurier",
+   "code_postal": "J9L 3G3",
+   "lat": 46.5492,
+   "lon": -75.5177,
+   "code_m02": "51217610"
+  },
+  "51217628": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE RIVIÈRE-ROUGE",
+   "adresse": "1525, rue de L'Annonciation Nord",
+   "ville": "Rivière-Rouge",
+   "code_postal": "J0T 1T0",
+   "lat": 46.4208,
+   "lon": -74.8847,
+   "code_m02": "51217628"
+  },
+  "51218097": {
+   "nom": "HÔPITAL DE VERDUN",
+   "adresse": "4000, boulevard LaSalle",
+   "ville": "Montréal",
+   "code_postal": "H4G 2A3",
+   "lat": 45.4641,
+   "lon": -73.564,
+   "code_m02": "51218097"
+  },
+  "51218352": {
+   "nom": "CENTRE HOSPITALIER RÉGIONAL DU GRAND-PORTAGE",
+   "adresse": "75, rue Saint-Henri",
+   "ville": "Rivière-du-Loup",
+   "code_postal": "G5R 2A4",
+   "lat": 47.8187,
+   "lon": -69.5403,
+   "code_m02": "51218352"
+  },
+  "51218394": {
+   "nom": "HÔPITAL DE CHICOUTIMI",
+   "adresse": "305, rue Saint-Vallier,",
+   "ville": "Saguenay",
+   "code_postal": "G7H 5H6",
+   "lat": 48.426,
+   "lon": -71.0486,
+   "code_m02": "51218394"
+  },
+  "51218501": {
+   "nom": "CENTRE DE SANTÉ DE CHIBOUGAMAU",
+   "adresse": "51, 3e Rue",
+   "ville": "Chibougamau",
+   "code_postal": "G8P 1N1",
+   "lat": 49.916,
+   "lon": -74.3492,
+   "code_m02": "51218501"
+  },
+  "51218519": {
+   "nom": "CENTRE DE SANTÉ RENÉ-RICARD",
+   "adresse": "32, 3e Avenue",
+   "ville": "Chapais",
+   "code_postal": "G0W 1H0",
+   "lat": 49.7808,
+   "lon": -74.8544,
+   "code_m02": "51218519"
+  },
+  "51218527": {
+   "nom": "CENTRE DE SANTÉ LEBEL",
+   "adresse": "950, boulevard Quévillon Nord",
+   "ville": "Lebel-sur-Quévillon",
+   "code_postal": "J0Y 1X0",
+   "lat": 49.0561,
+   "lon": -76.9833,
+   "code_m02": "51218527"
+  },
+  "51218535": {
+   "nom": "CENTRE DE SANTÉ ISLE-DIEU",
+   "adresse": "130, boulevard  Matagami",
+   "ville": "Matagami",
+   "code_postal": "J0Y 2A0",
+   "lat": 49.7568,
+   "lon": -77.6283,
+   "code_m02": "51218535"
+  },
+  "51218543": {
+   "nom": "CENTRE DE SANTÉ DE RADISSON",
+   "adresse": "199, rue Jolliet",
+   "ville": "Eeyou Istchee Baie-James",
+   "code_postal": "J0Y 2X0",
+   "lat": 53.7918,
+   "lon": -77.6196,
+   "code_m02": "51218543"
+  },
+  "51218733": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DES ESCOUMINS",
+   "adresse": "4, rue de l'Hôpital",
+   "ville": "Les Escoumins",
+   "code_postal": "G0T 1K0",
+   "lat": 48.3521,
+   "lon": -69.4071,
+   "code_m02": "51218733"
+  },
+  "51218741": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE FORESTVILLE",
+   "adresse": "2, 7e rue",
+   "ville": "Forestville",
+   "code_postal": "G0T 1E0",
+   "lat": 48.7372,
+   "lon": -69.0742,
+   "code_m02": "51218741"
+  },
+  "51218840": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE VILLE-MARIE",
+   "adresse": "22, rue Notre-Dame Nord",
+   "ville": "Ville-Marie",
+   "code_postal": "J9V 1W8",
+   "lat": 47.3329,
+   "lon": -79.4444,
+   "code_m02": "51247542"
+  },
+  "51218980": {
+   "nom": "HÔPITAL DE MATANE",
+   "adresse": "333, rue Thibault",
+   "ville": "Matane",
+   "code_postal": "G4W 2W5",
+   "lat": 48.8436,
+   "lon": -67.5244,
+   "code_m02": "51218980"
+  },
+  "51219004": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE LA MINGANIE",
+   "adresse": "1035, promenade des Anciens",
+   "ville": "Havre-Saint-Pierre",
+   "code_postal": "G0G 1P0",
+   "lat": 50.2377,
+   "lon": -63.6047,
+   "code_m02": "51245116"
+  },
+  "51219046": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE MEMPHRÉMAGOG",
+   "adresse": "50, rue Saint-Patrice Est",
+   "ville": "Magog",
+   "code_postal": "J1X 3X3",
+   "lat": 45.2651,
+   "lon": -72.1451,
+   "code_m02": "51219046"
+  },
+  "51219160": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE FORTIERVILLE",
+   "adresse": "216, rue Principale",
+   "ville": "Fortierville",
+   "code_postal": "G0S 1J0",
+   "lat": 46.4864,
+   "lon": -72.0304,
+   "code_m02": "51219160"
+  },
+  "51219293": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DES SOURCES",
+   "adresse": "475, 3e Avenue",
+   "ville": "Val-des-Sources",
+   "code_postal": "J1T 1X6",
+   "lat": 45.7718,
+   "lon": -71.9261,
+   "code_m02": "51247583"
+  },
+  "51219350": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE LA MRC DE COATICOOK",
+   "adresse": "138, rue Jeanne-Mance",
+   "ville": "Coaticook",
+   "code_postal": "J1A 1W3",
+   "lat": 45.135,
+   "lon": -71.8123,
+   "code_m02": "51247617"
+  },
+  "51219384": {
+   "nom": "HÔPITAL DE DOLBEAU-MISTASSINI",
+   "adresse": "2000, boulevard Sacré-Coeur",
+   "ville": "Dolbeau-Mistassini",
+   "code_postal": "G8L 2R5",
+   "lat": 48.8858,
+   "lon": -72.2394,
+   "code_m02": "51219384"
+  },
+  "51219400": {
+   "nom": "HÔPITAL D'ALMA",
+   "adresse": "300, boulevard Champlain Sud",
+   "ville": "Alma",
+   "code_postal": "G8B 5W3",
+   "lat": 48.5506,
+   "lon": -71.6651,
+   "code_m02": "51219400"
+  },
+  "51219418": {
+   "nom": "CLSC DE POHÉNÉGAMOOK",
+   "adresse": "1922, rue Saint-Vallier",
+   "ville": "Pohénégamook",
+   "code_postal": "G0L 1J0",
+   "lat": 47.4898,
+   "lon": -69.2813,
+   "code_m02": "51219418"
+  },
+  "51219442": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE MANSFIELD-ET-PONTEFRACT",
+   "adresse": "160, Chemin de la Chute",
+   "ville": "Mansfield-et-Pontefract",
+   "code_postal": "J0X 1R0",
+   "lat": 45.8475,
+   "lon": -76.7297,
+   "code_m02": "51245058"
+  },
+  "51219459": {
+   "nom": "HÔPITAL ET CHSLD DU PONTIAC",
+   "adresse": "200, rue Argue",
+   "ville": "Shawville",
+   "code_postal": "J0X 2Y0",
+   "lat": 45.606,
+   "lon": -76.484,
+   "code_m02": "51219459"
+  },
+  "51219491": {
+   "nom": "CLSC ET CENTRE D'HÉBERGEMENT DE LA PETITE-NATION",
+   "adresse": "14, rue Saint-André",
+   "ville": "Saint-André-Avellin",
+   "code_postal": "J0V 1W0",
+   "lat": 45.7225,
+   "lon": -75.0585,
+   "code_m02": "51219491"
+  },
+  "51219673": {
+   "nom": "CHSLD ET HÔPITAL PAUL-GILBERT",
+   "adresse": "9330, boulevard du Centre-Hospitalier",
+   "ville": "Lévis",
+   "code_postal": "G6X 1L6",
+   "lat": 46.7254,
+   "lon": -71.2594,
+   "code_m02": "51245199"
+  },
+  "51219731": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DU HAUT-SAINT-MAURICE",
+   "adresse": "885, boulevard Ducharme",
+   "ville": "La Tuque",
+   "code_postal": "G9X 3C1",
+   "lat": 47.4285,
+   "lon": -72.7857,
+   "code_m02": "51219731"
+  },
+  "51220051": {
+   "nom": "HÔPITAL DU CENTRE-DE-LA-MAURICIE",
+   "adresse": "50, 119e Rue",
+   "ville": "Shawinigan",
+   "code_postal": "G9P 5K1",
+   "lat": 46.5256,
+   "lon": -72.7434,
+   "code_m02": "51220051"
+  },
+  "51220168": {
+   "nom": "PAVILLON SAINTE-MARIE",
+   "adresse": "1991, boulevard du Carmel",
+   "ville": "Trois-Rivières",
+   "code_postal": "G8Z 3R9",
+   "lat": 46.3544,
+   "lon": -72.5632,
+   "code_m02": "51220168"
+  },
+  "51220499": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE TROIS-PISTOLES",
+   "adresse": "550, rue Notre-Dame Est",
+   "ville": "Trois-Pistoles",
+   "code_postal": "G0L 4K0",
+   "lat": 48.1327,
+   "lon": -69.1593,
+   "code_m02": "51236156"
+  },
+  "51220523": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX CHRIST-ROI",
+   "adresse": "675, rue Saint-Jean-Baptiste",
+   "ville": "Nicolet",
+   "code_postal": "J3T 1S4",
+   "lat": 46.2315,
+   "lon": -72.6265,
+   "code_m02": "51246338"
+  },
+  "51220903": {
+   "nom": "HÔPITAL DE GASPÉ",
+   "adresse": "215, boulevard de York Ouest",
+   "ville": "Gaspé",
+   "code_postal": "G4X 2W2",
+   "lat": 48.8129,
+   "lon": -64.4966,
+   "code_m02": "51220903"
+  },
+  "51220978": {
+   "nom": "CLSC ET CENTRE DE SERVICES AMBULATOIRES DE PASPÉBIAC",
+   "adresse": "273, boulevard Gérard-D.-Levesque",
+   "ville": "Paspébiac",
+   "code_postal": "G0C 2K0",
+   "lat": 48.022,
+   "lon": -65.2868,
+   "code_m02": "51220978"
+  },
+  "51221083": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE LA SARRE",
+   "adresse": "679, 2e Rue Est",
+   "ville": "La Sarre",
+   "code_postal": "J9Z 2X7",
+   "lat": 48.7864,
+   "lon": -79.1985,
+   "code_m02": "51247559"
+  },
+  "51221141": {
+   "nom": "HÔPITAL NOTRE-DAME-DE-FATIMA",
+   "adresse": "1201, 6e Avenue Pilote",
+   "ville": "La Pocatière",
+   "code_postal": "G0R 1Z0",
+   "lat": 47.3718,
+   "lon": -70.0262,
+   "code_m02": "51221141"
+  },
+  "51221299": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE GRANDE-VALLÉE",
+   "adresse": "71, rue Saint-François-Xavier Ouest",
+   "ville": "Grande-Vallée",
+   "code_postal": "G0E 1K0",
+   "lat": 49.2272,
+   "lon": -65.1044,
+   "code_m02": "51247732"
+  },
+  "51221307": {
+   "nom": "CLSC ET CENTRE DE SERVICES AMBULATOIRES DE MURDOCHVILLE",
+   "adresse": "600, avenue William-May",
+   "ville": "Murdochville",
+   "code_postal": "G0E 1W0",
+   "lat": 48.9613,
+   "lon": -65.4935,
+   "code_m02": "51221307"
+  },
+  "51221364": {
+   "nom": "HÔPITAL DE LA BAIE",
+   "adresse": "1000, rue du Docteur-Desgagné",
+   "ville": "Saguenay",
+   "code_postal": "G7B 2Y6",
+   "lat": 48.3439,
+   "lon": -70.8832,
+   "code_m02": "51221364"
+  },
+  "51221539": {
+   "nom": "HÔPITAL ET CLSC DE SAINTE-ANNE-DES-MONTS",
+   "adresse": "50, rue du Belvédère",
+   "ville": "Sainte-Anne-des-Monts",
+   "code_postal": "G4V 1X4",
+   "lat": 49.1186,
+   "lon": -66.4828,
+   "code_m02": "51247799"
+  },
+  "51221703": {
+   "nom": "HÔPITAL DE GATINEAU",
+   "adresse": "909, boulevard La Vérendrye Ouest",
+   "ville": "Gatineau",
+   "code_postal": "J8P 7H2",
+   "lat": 45.4933,
+   "lon": -75.6911,
+   "code_m02": "51221703"
+  },
+  "51221711": {
+   "nom": "HÔPITAL DE HULL",
+   "adresse": "116, boulevard Lionel-Émond",
+   "ville": "Gatineau",
+   "code_postal": "J8Y 1W7",
+   "lat": 45.4449,
+   "lon": -75.746,
+   "code_m02": "51221711"
+  },
+  "51221877": {
+   "nom": "HÔPITAL DE NOTRE-DAME-DU-LAC",
+   "adresse": "58, rue de l'Église",
+   "ville": "Témiscouata-sur-le-Lac",
+   "code_postal": "G0L 1X0",
+   "lat": 47.6124,
+   "lon": -68.7993,
+   "code_m02": "51221877"
+  },
+  "51221893": {
+   "nom": "HÔPITAL DE MANIWAKI",
+   "adresse": "309, boulevard Desjardins",
+   "ville": "Maniwaki",
+   "code_postal": "J9E 2E7",
+   "lat": 46.3909,
+   "lon": -75.9794,
+   "code_m02": "51221893"
+  },
+  "51222800": {
+   "nom": "CHU SAINTE-JUSTINE",
+   "adresse": "3175, chemin de la Côte-Sainte-Catherine",
+   "ville": "Montréal",
+   "code_postal": "H3T 1C5",
+   "lat": 45.5032,
+   "lon": -73.6249,
+   "code_m02": "51222800"
+  },
+  "51223188": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE SAINT-MARC-DES-CARRIÈRES",
+   "adresse": "1045, boulevard Bona-Dussault",
+   "ville": "Saint-Marc-des-Carrières",
+   "code_postal": "G0A 4B0",
+   "lat": 46.6809,
+   "lon": -72.0497,
+   "code_m02": "51247344"
+  },
+  "51223196": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE SAINT-RAYMOND",
+   "adresse": "700, rue Saint-Cyrille",
+   "ville": "Saint-Raymond",
+   "code_postal": "G3L 1W1",
+   "lat": 46.8952,
+   "lon": -71.8224,
+   "code_m02": "51247302"
+  },
+  "51223279": {
+   "nom": "L'HÔPITAL DE MONTRÉAL POUR ENFANTS",
+   "adresse": "1001, boulevard Décarie",
+   "ville": "Montréal",
+   "code_postal": "H4A 3J1",
+   "lat": 45.4723,
+   "lon": -73.6013,
+   "code_m02": "51223279"
+  },
+  "51223295": {
+   "nom": "HÔPITAL ROYAL VICTORIA",
+   "adresse": "1001, boulevard Décarie",
+   "ville": "Montréal",
+   "code_postal": "H4A 3J1",
+   "lat": 45.4727,
+   "lon": -73.6011,
+   "code_m02": "51223295"
+  },
+  "51223832": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DU GRANIT",
+   "adresse": "3569, rue Laval",
+   "ville": "Lac-Mégantic",
+   "code_postal": "G6B 1A5",
+   "lat": 45.5886,
+   "lon": -70.9058,
+   "code_m02": "51223832"
+  },
+  "51224392": {
+   "nom": "HÔPITAL DE LASALLE",
+   "adresse": "8585, terrasse Champlain",
+   "ville": "Montréal",
+   "code_postal": "H8P 1C1",
+   "lat": 45.4208,
+   "lon": -73.6234,
+   "code_m02": "51224392"
+  },
+  "51224541": {
+   "nom": "HÔPITAL ET CENTRE DE RÉADAPTATION DE JONQUIÈRE",
+   "adresse": "2230, rue de l'Hôpital",
+   "ville": "Saguenay",
+   "code_postal": "G7X 7X2",
+   "lat": 48.4136,
+   "lon": -71.2351,
+   "code_m02": "51224541"
+  },
+  "51225001": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX CHAUVEAU",
+   "adresse": "11999, rue de l'Hôpital",
+   "ville": "Québec",
+   "code_postal": "G2A 2T7",
+   "lat": 46.8532,
+   "lon": -71.37,
+   "code_m02": "51225001"
+  },
+  "51225357": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE SAINTE-ANNE-DE-BEAUPRÉ",
+   "adresse": "11000, rue des Montagnards",
+   "ville": "Beaupré",
+   "code_postal": "G0A 1E0",
+   "lat": 47.0427,
+   "lon": -70.9002,
+   "code_m02": "51225357"
+  },
+  "51225589": {
+   "nom": "HÔPITAL DE VAL-D'OR",
+   "adresse": "725, 6e Rue",
+   "ville": "Val-d'Or",
+   "code_postal": "J9P 3Y1",
+   "lat": 48.0961,
+   "lon": -77.7968,
+   "code_m02": "51225589"
+  },
+  "51226777": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE SAINTE-AGATHE",
+   "adresse": "234, rue Saint-Vincent",
+   "ville": "Sainte-Agathe-des-Monts",
+   "code_postal": "J8C 2B8",
+   "lat": 46.0554,
+   "lon": -74.2888,
+   "code_m02": "51246874"
+  },
+  "51226892": {
+   "nom": "HÔPITAL D'AMQUI",
+   "adresse": "135, avenue Gaëtan-Archambault",
+   "ville": "Amqui",
+   "code_postal": "G5J 2K5",
+   "lat": 48.4685,
+   "lon": -67.4193,
+   "code_m02": "51226892"
+  },
+  "51227569": {
+   "nom": "HÔTEL-DIEU DE LÉVIS",
+   "adresse": "143, rue Wolfe",
+   "ville": "Lévis",
+   "code_postal": "G6V 3Z1",
+   "lat": 46.815,
+   "lon": -71.1773,
+   "code_m02": "51227569"
+  },
+  "51227775": {
+   "nom": "HÔPITAL DE CHANDLER",
+   "adresse": "451, rue Monseigneur-Ross Est",
+   "ville": "Chandler",
+   "code_postal": "G0C 1K0",
+   "lat": 48.3548,
+   "lon": -64.6717,
+   "code_m02": "51227775"
+  },
+  "51227783": {
+   "nom": "HÔPITAL DE L'ARCHIPEL",
+   "adresse": "430, chemin Principal",
+   "ville": "Les Îles-de-la-Madeleine",
+   "code_postal": "G4T 1R9",
+   "lat": 47.3756,
+   "lon": -61.8688,
+   "code_m02": "51227783"
+  },
+  "51227882": {
+   "nom": "HÔPITAL RÉGIONAL DE RIMOUSKI",
+   "adresse": "150, avenue Rouleau",
+   "ville": "Rimouski",
+   "code_postal": "G5L 5T1",
+   "lat": 48.447,
+   "lon": -68.5305,
+   "code_m02": "51227882"
+  },
+  "51227908": {
+   "nom": "HÔPITAL ET GROUPE DE MÉDECINE DE FAMILLE UNIVERSITAIRE DE MARIA",
+   "adresse": "419, boulevard Perron",
+   "ville": "Maria",
+   "code_postal": "G0C 1Y0",
+   "lat": 48.1692,
+   "lon": -65.9935,
+   "code_m02": "51227908"
+  },
+  "51228005": {
+   "nom": "HÔPITAL BARRIE MEMORIAL / BARRIE MEMORIAL HOSPITAL",
+   "adresse": "28, rue Gale",
+   "ville": "Ormstown",
+   "code_postal": "J0S 1K0",
+   "lat": 45.1263,
+   "lon": -73.9999,
+   "code_m02": "51228005"
+  },
+  "51228039": {
+   "nom": "HÔTEL-DIEU D'ARTHABASKA",
+   "adresse": "5, rue des Hospitalières",
+   "ville": "Victoriaville",
+   "code_postal": "G6P 6N2",
+   "lat": 46.0406,
+   "lon": -71.915,
+   "code_m02": "51228039"
+  },
+  "51228062": {
+   "nom": "HÔPITAL PIERRE-LE GARDEUR",
+   "adresse": "911, montée des Pionniers",
+   "ville": "Terrebonne",
+   "code_postal": "J6V 2H2",
+   "lat": 45.724,
+   "lon": -73.5105,
+   "code_m02": "51228062"
+  },
+  "51228120": {
+   "nom": "HÔPITAL DE GRANBY",
+   "adresse": "205, boulevard Leclerc Ouest",
+   "ville": "Granby",
+   "code_postal": "J2G 1T7",
+   "lat": 45.4106,
+   "lon": -72.723,
+   "code_m02": "51228120"
+  },
+  "51228203": {
+   "nom": "HÔPITAL ET CENTRE D'HÉBERGEMENT DE ROBERVAL",
+   "adresse": "450, rue Brassard",
+   "ville": "Roberval",
+   "code_postal": "G8H 1B9",
+   "lat": 48.5077,
+   "lon": -72.219,
+   "code_m02": "51228203"
+  },
+  "51228278": {
+   "nom": "HÔPITAL GÉNÉRAL DU LAKESHORE",
+   "adresse": "160, avenue Stillview",
+   "ville": "Pointe-Claire",
+   "code_postal": "H9R 2Y2",
+   "lat": 45.4486,
+   "lon": -73.8337,
+   "code_m02": "51228278"
+  },
+  "51228310": {
+   "nom": "HÔPITAL DE LACHINE",
+   "adresse": "650, 16e Avenue",
+   "ville": "Montréal",
+   "code_postal": "H8S 3N5",
+   "lat": 45.4408,
+   "lon": -73.677,
+   "code_m02": "51228310"
+  },
+  "51228492": {
+   "nom": "HÔPITAL FLEURY",
+   "adresse": "2180, rue Fleury Est",
+   "ville": "Montréal",
+   "code_postal": "H2B 1K3",
+   "lat": 45.5718,
+   "lon": -73.6504,
+   "code_m02": "51228492"
+  },
+  "51228500": {
+   "nom": "HÔPITAL JEAN-TALON",
+   "adresse": "1385, rue Jean-Talon Est",
+   "ville": "Montréal",
+   "code_postal": "H2E 1S6",
+   "lat": 45.5459,
+   "lon": -73.6095,
+   "code_m02": "51228500"
+  },
+  "51228690": {
+   "nom": "HÔPITAL ET CLSC DE LA MALBAIE",
+   "adresse": "303, rue Saint-Étienne",
+   "ville": "La Malbaie",
+   "code_postal": "G5A 1T1",
+   "lat": 47.6562,
+   "lon": -70.1517,
+   "code_m02": "51228690"
+  },
+  "51228716": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE BAIE-SAINT-PAUL",
+   "adresse": "88, rue Racine",
+   "ville": "Baie-Saint-Paul",
+   "code_postal": "G3Z 0K3",
+   "lat": 47.4398,
+   "lon": -70.5121,
+   "code_m02": "51244804"
+  },
+  "51228757": {
+   "nom": "HÔPITAL DE LA CITÉ-DE-LA-SANTÉ",
+   "adresse": "1755, boulevard René-Laennec",
+   "ville": "Laval",
+   "code_postal": "H7M 3L9",
+   "lat": 45.6033,
+   "lon": -73.7108,
+   "code_m02": "51228757"
+  },
+  "51228765": {
+   "nom": "CLSC ET HÔPITAL LE ROYER",
+   "adresse": "635, boulevard Jolliet",
+   "ville": "Baie-Comeau",
+   "code_postal": "G5C 1P1",
+   "lat": 49.1902,
+   "lon": -68.2525,
+   "code_m02": "51228765"
+  },
+  "51228781": {
+   "nom": "HÔPITAL SAINTE-CROIX",
+   "adresse": "570, rue Heriot",
+   "ville": "Drummondville",
+   "code_postal": "J2B 1C1",
+   "lat": 45.88,
+   "lon": -72.4773,
+   "code_m02": "51228781"
+  },
+  "51228799": {
+   "nom": "HÔPITAL ET CHSLD MÉMORIAL DE WAKEFIELD / WAKEFIELD MEMORIAL HOSPITAL",
+   "adresse": "101, chemin Burnside",
+   "ville": "La Pêche",
+   "code_postal": "J0X 3G0",
+   "lat": 45.6486,
+   "lon": -75.9326,
+   "code_m02": "51228799"
+  },
+  "51228823": {
+   "nom": "HÔPITAL ET CHSLD DE PAPINEAU",
+   "adresse": "155, rue Maclaren Est",
+   "ville": "Gatineau",
+   "code_postal": "J8L 0C2",
+   "lat": 45.5886,
+   "lon": -75.4115,
+   "code_m02": "51228823"
+  },
+  "51228856": {
+   "nom": "HÔPITAL DE LANAUDIÈRE ET CENTRE D'HÉBERGEMENT PARPHILIA-FERLAND",
+   "adresse": "1000, boulevard Sainte-Anne",
+   "ville": "Saint-Charles-Borromée",
+   "code_postal": "J6E 6J2",
+   "lat": 46.0393,
+   "lon": -73.457,
+   "code_m02": "51244945"
+  },
+  "51228864": {
+   "nom": "HÔPITAL DE SAINT-EUSTACHE",
+   "adresse": "520, boulevard Arthur-Sauvé",
+   "ville": "Saint-Eustache",
+   "code_postal": "J7R 5B1",
+   "lat": 45.5713,
+   "lon": -73.9137,
+   "code_m02": "51228864"
+  },
+  "51228880": {
+   "nom": "HÔPITAL DE SAINT-JÉRÔME",
+   "adresse": "290, rue Montigny",
+   "ville": "Saint-Jérôme",
+   "code_postal": "J7Z 5T3",
+   "lat": 45.7656,
+   "lon": -74.0002,
+   "code_m02": "51228880"
+  },
+  "51228906": {
+   "nom": "HÔPITAL D'AMOS",
+   "adresse": "622, 4e Rue Ouest",
+   "ville": "Amos",
+   "code_postal": "J9T 2S2",
+   "lat": 48.5745,
+   "lon": -78.1255,
+   "code_m02": "51228906"
+  },
+  "51228922": {
+   "nom": "HÔPITAL DE ROUYN-NORANDA",
+   "adresse": "4, 9e Rue",
+   "ville": "Rouyn-Noranda",
+   "code_postal": "J9X 2B2",
+   "lat": 48.2438,
+   "lon": -79.0193,
+   "code_m02": "51228922"
+  },
+  "51228948": {
+   "nom": "HÔPITAL DE THETFORD",
+   "adresse": "1717, rue Notre-Dame Est",
+   "ville": "Thetford Mines",
+   "code_postal": "G6G 2V4",
+   "lat": 46.1095,
+   "lon": -71.2785,
+   "code_m02": "51245231"
+  },
+  "51228963": {
+   "nom": "HÔPITAL DE MONTMAGNY",
+   "adresse": "350, boulevard Taché Ouest",
+   "ville": "Montmagny",
+   "code_postal": "G5V 3R8",
+   "lat": 46.9764,
+   "lon": -70.5967,
+   "code_m02": "51245223"
+  },
+  "51228971": {
+   "nom": "HÔPITAL DE SAINT-GEORGES",
+   "adresse": "1515, 17e rue",
+   "ville": "Saint-Georges",
+   "code_postal": "G5Y 4T8",
+   "lat": 46.1097,
+   "lon": -70.6852,
+   "code_m02": "51228971"
+  },
+  "51229011": {
+   "nom": "HÔPITAL PIERRE-BOUCHER",
+   "adresse": "1333, boulevard Jacques-Cartier Est",
+   "ville": "Longueuil",
+   "code_postal": "J4M 2A5",
+   "lat": 45.5383,
+   "lon": -73.4588,
+   "code_m02": "51229011"
+  },
+  "51229045": {
+   "nom": "HÔPITAL DU HAUT-RICHELIEU",
+   "adresse": "920, boulevard du Séminaire Nord",
+   "ville": "Saint-Jean-sur-Richelieu",
+   "code_postal": "J3A 1B7",
+   "lat": 45.3325,
+   "lon": -73.2702,
+   "code_m02": "51229045"
+  },
+  "51229102": {
+   "nom": "HÔTEL-DIEU DE SOREL",
+   "adresse": "400, avenue de l'Hôtel-Dieu",
+   "ville": "Sorel-Tracy",
+   "code_postal": "J3P 1N5",
+   "lat": 46.0458,
+   "lon": -73.0956,
+   "code_m02": "51229102"
+  },
+  "51229136": {
+   "nom": "HÔPITAL DU SUROÎT",
+   "adresse": "150, rue Saint-Thomas",
+   "ville": "Salaberry-de-Valleyfield",
+   "code_postal": "J6T 6C1",
+   "lat": 45.2509,
+   "lon": -74.1307,
+   "code_m02": "51229136"
+  },
+  "51229151": {
+   "nom": "HÔPITAL ANNA-LABERGE",
+   "adresse": "200, boulevard Brisebois",
+   "ville": "Châteauguay",
+   "code_postal": "J6K 4W8",
+   "lat": 45.3457,
+   "lon": -73.7634,
+   "code_m02": "51229151"
+  },
+  "51229185": {
+   "nom": "HÔPITAL BROME-MISSISQUOI-PERKINS",
+   "adresse": "950, rue Principale",
+   "ville": "Cowansville",
+   "code_postal": "J2K 1K3",
+   "lat": 45.2071,
+   "lon": -72.7144,
+   "code_m02": "51229185"
+  },
+  "51229193": {
+   "nom": "HÔPITAL HONORÉ-MERCIER",
+   "adresse": "2750, boulevard Laframboise",
+   "ville": "Saint-Hyacinthe",
+   "code_postal": "J2S 4Y8",
+   "lat": 45.6348,
+   "lon": -72.9595,
+   "code_m02": "51229193"
+  },
+  "51229896": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE PORT-CARTIER",
+   "adresse": "3, rue De Shelter Bay",
+   "ville": "Port-Cartier",
+   "code_postal": "G5B 2W9",
+   "lat": 50.0238,
+   "lon": -66.894,
+   "code_m02": "51245132"
+  },
+  "51232023": {
+   "nom": "HÔPITAL ET CLSC DE SEPT-ÎLES",
+   "adresse": "45, rue du Père-Divet",
+   "ville": "Sept-Îles",
+   "code_postal": "G4R 3N7",
+   "lat": 50.2098,
+   "lon": -66.384,
+   "code_m02": "51232023"
+  },
+  "51232130": {
+   "nom": "INSTITUT UNIVERSITAIRE DE CARDIOLOGIE ET DE PNEUMOLOGIE DE QUÉBEC",
+   "adresse": "2725, chemin Sainte-Foy",
+   "ville": "Québec",
+   "code_postal": "G1V 4G5",
+   "lat": 46.7791,
+   "lon": -71.2977,
+   "code_m02": "51232130"
+  },
+  "51233583": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX AVELLIN-DALCOURT",
+   "adresse": "450, 2e Rue",
+   "ville": "Louiseville",
+   "code_postal": "J5V 1V3",
+   "lat": 46.2546,
+   "lon": -72.929,
+   "code_m02": "51233583"
+  },
+  "51233609": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE TÉMISCAMING-KIPAWA",
+   "adresse": "180, rue Anvik",
+   "ville": "Témiscaming",
+   "code_postal": "J0Z 3R0",
+   "lat": 46.7257,
+   "lon": -79.0941,
+   "code_m02": "51247476"
+  },
+  "51233799": {
+   "nom": "HÔPITAL CHARLES-LE MOYNE",
+   "adresse": "3120, boulevard Taschereau",
+   "ville": "Longueuil",
+   "code_postal": "J4V 2H1",
+   "lat": 45.4973,
+   "lon": -73.4864,
+   "code_m02": "51233799"
+  },
+  "51233914": {
+   "nom": "HÔPITAL DE L'ENFANT-JÉSUS",
+   "adresse": "1401, 18e Rue",
+   "ville": "Québec",
+   "code_postal": "G1J 1Z4",
+   "lat": 46.8372,
+   "lon": -71.2255,
+   "code_m02": "51233914"
+  },
+  "51234508": {
+   "nom": "CENTRE MULTISERVICES DE SANTÉ ET DE SERVICES SOCIAUX DE LA BASSE-CÔTE-NORD",
+   "adresse": "1070, boulevard Docteur-Camille-Marcoux",
+   "ville": "Blanc-Sablon",
+   "code_postal": "G0G 1W0",
+   "lat": 51.4116,
+   "lon": -57.2032,
+   "code_m02": "51245140"
+  },
+  "51235190": {
+   "nom": "HÔPITAL DOUGLAS",
+   "adresse": "6875, boulevard Lasalle",
+   "ville": "Montréal",
+   "code_postal": "H4H 1R3",
+   "lat": 45.4421,
+   "lon": -73.5844,
+   "code_m02": "51235190"
+  },
+  "51235307": {
+   "nom": "INSTITUT UNIVERSITAIRE EN SANTÉ MENTALE DE MONTRÉAL",
+   "adresse": "7401, rue Hochelaga",
+   "ville": "Montréal",
+   "code_postal": "H1N 3M5",
+   "lat": 45.5886,
+   "lon": -73.529,
+   "code_m02": "51235307"
+  },
+  "51236297": {
+   "nom": "CENTRE HOSPITALIER DE L'UNIVERSITÉ DE MONTRÉAL",
+   "adresse": "1000, rue Saint-Denis",
+   "ville": "Montréal",
+   "code_postal": "H2X 0A9",
+   "lat": 45.5118,
+   "lon": -73.5563,
+   "code_m02": "51236297"
+  },
+  "51236313": {
+   "nom": "HÔPITAL NOTRE-DAME",
+   "adresse": "1560, rue Sherbrooke Est",
+   "ville": "Montréal",
+   "code_postal": "H2L 4M1",
+   "lat": 45.5254,
+   "lon": -73.5636,
+   "code_m02": "51236313"
+  },
+  "51848752": {
+   "nom": "HÔPITAL EN SANTÉ MENTALE ALBERT-PRÉVOST",
+   "adresse": "6555, boulevard Gouin Ouest",
+   "ville": "Montréal",
+   "code_postal": "H4K 1B3",
+   "lat": 45.529,
+   "lon": -73.729,
+   "code_m02": "51848752"
+  }
+ }
+}

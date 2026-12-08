@@ -1,0 +1,10 @@
+{
+  "name": "urgence-qc",
+  "private": true,
+  "description": "Achalandage des urgences du Québec (page statique, sans dépendance)",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

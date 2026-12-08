@@ -1,0 +1,8 @@
+{
+  "note": "Permis du fichier des urgences absents du fichier M02 et que le nom seul ne suffit pas à retrouver. Chaque ligne a été vérifiée à la main (nom, ville, établissement).",
+  "correspondances": {
+    "12685608": { "code_m02": "51233013", "verification": "Hôpital général juif = CENTRE HOSPITALIER UNIVERSITAIRE GÉNÉRAL JUIF, 4335, chemin de la Côte-Sainte-Catherine, Montréal" },
+    "51220523": { "code_m02": "51246338", "verification": "Christ-Roi de Santé Québec Mauricie-et-Centre-du-Québec = celui de Nicolet (un homonyme existe à Québec)" },
+    "51219442": { "code_m02": "51245058", "verification": "CMSSS de Mansfield-et-Pontefract, 160, chemin de la Chute (mission CHSGS absente dans M02)" }
+  }
+}

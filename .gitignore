@@ -1,0 +1,6 @@
+# Fichiers sources téléchargés de Données Québec (ne pas versionner)
+*.zip
+*.csv
+*.pdf
+_site/
+node_modules/

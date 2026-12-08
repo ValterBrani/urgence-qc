@@ -14,7 +14,7 @@ Page web statique qui montre l'achalandage des salles d'urgence du Québec et ai
 - Rafraîchissement automatique toutes les 10 minutes quand la page est visible. Un avertissement s'affiche quand le relevé a plus de 2 heures.
 - La carte (Leaflet 1.9.4, avec empreinte SRI) n'est chargée qu'au clic sur « Afficher la carte ».
 - La recherche d'une ville connue (où il y a une urgence) se fait sans réseau. Les autres villes et les codes postaux sont envoyés à Nominatim (OpenStreetMap), au plus une requête par seconde, seulement au clic sur « Chercher ».
-- Nominatim ne connaît qu'une partie des codes postaux canadiens. S'il ne trouve pas le code, la page utilise une position approximative du secteur postal (3 premiers caractères, `data/secteurs-postaux.json`, 327 secteurs du Québec), calculée à partir des installations du fichier M02.
+- Nominatim ne connaît qu'une partie des codes postaux canadiens. S'il ne trouve pas le code, la page utilise une position approximative du secteur postal (3 premiers caractères, `data/secteurs-postaux.json`, 417 secteurs du Québec). Elle vient de la médiane des installations du fichier M02, ou à défaut du [service de géolocalisation de Ressources naturelles Canada](https://geogratis.gc.ca/site/fra/geoloc) (`scripts/secteurs-rncan.json`, à régénérer avec `node scripts/telecharger-secteurs-rncan.mjs`).
 
 ## Structure
 
@@ -70,4 +70,5 @@ Au 2026-12-08 : 120 installations sur 120 ont des coordonnées (92 par permis, 2
 
 - Données : ministère de la Santé et des Services sociaux, via [Données Québec](https://www.donneesquebec.ca/recherche/dataset/fichier-horaire-des-donnees-de-la-situation-a-l-urgence), licence [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
 - Fond de carte © [contributeurs d'OpenStreetMap](https://www.openstreetmap.org/copyright). Géocodage : [Nominatim](https://nominatim.org/).
+- Centres des secteurs postaux sans installation : Ressources naturelles Canada, service de géolocalisation.
 - Code : licence MIT, © Nedim Šačić.
